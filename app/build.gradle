@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'pl.keitai.launcher'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'pl.keitai.launcher'
+        minSdk 29
+        targetSdk 29
+        versionCode 1
+        versionName '0.1'
+    }
+}
